@@ -409,7 +409,7 @@ Does dropping it slow anything down? Two plain before/after runs gave contradict
 ## Author
 
 **Harsh Soni**  
-[GitHub](https://github.com/harshcode1) · [LinkedIn](https://linkedin.com/in/harshsoni9995)
+[GitHub](https://github.com/harshcode1) · [LinkedIn](https://linkedin.com/in/harsh-soni)
 
 ---
 
